@@ -1,0 +1,22 @@
+{
+  "dataset": "arguana",
+  "retriever": "bm25",
+  "top_k": 5,
+  "ndcg@5": 0.2063,
+  "mrr@5": 0.1445,
+  "map@5": 0.1445,
+  "recall@5": 0.3926,
+  "precision@5": 0.0785,
+  "latency_mean_ms": 253.4,
+  "latency_median_ms": 227.54,
+  "latency_p95_ms": 456.21,
+  "latency_p99_ms": 676.17,
+  "latency_max_ms": 1185.82,
+  "exact_match": 0.0,
+  "f1": 0.157,
+  "rouge_l": 0.121,
+  "index_build_time_s": 0.51,
+  "index_size_mb": 0.0,
+  "num_docs": 8674,
+  "num_queries": 1406
+}

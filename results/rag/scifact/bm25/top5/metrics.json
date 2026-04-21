@@ -1,0 +1,22 @@
+{
+  "dataset": "scifact",
+  "retriever": "bm25",
+  "top_k": 5,
+  "ndcg@5": 0.5354,
+  "mrr@5": 0.514,
+  "map@5": 0.5041,
+  "recall@5": 0.6158,
+  "precision@5": 0.1347,
+  "latency_mean_ms": 8.67,
+  "latency_median_ms": 7.89,
+  "latency_p95_ms": 16.15,
+  "latency_p99_ms": 18.7,
+  "latency_max_ms": 20.99,
+  "exact_match": 0.0,
+  "f1": 0.0952,
+  "rouge_l": 0.0644,
+  "index_build_time_s": 0.36,
+  "index_size_mb": 0.0,
+  "num_docs": 5183,
+  "num_queries": 300
+}

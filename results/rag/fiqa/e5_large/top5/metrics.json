@@ -1,0 +1,22 @@
+{
+  "dataset": "fiqa",
+  "retriever": "e5_large",
+  "top_k": 5,
+  "ndcg@5": 0.3878,
+  "mrr@5": 0.4904,
+  "map@5": 0.3157,
+  "recall@5": 0.3972,
+  "precision@5": 0.1852,
+  "latency_mean_ms": 6.23,
+  "latency_median_ms": 6.17,
+  "latency_p95_ms": 7.31,
+  "latency_p99_ms": 9.67,
+  "latency_max_ms": 9.67,
+  "exact_match": 0.0,
+  "f1": 0.1497,
+  "rouge_l": 0.1145,
+  "index_build_time_s": 3732.03,
+  "index_size_mb": 236.09,
+  "num_docs": 57638,
+  "num_queries": 648
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "nfcorpus",
+  "retriever": "bm25",
+  "top_k": 5,
+  "ndcg@5": 0.2986,
+  "mrr@5": 0.4606,
+  "map@5": 0.0853,
+  "recall@5": 0.101,
+  "precision@5": 0.2551,
+  "latency_mean_ms": 1.58,
+  "latency_median_ms": 1.01,
+  "latency_p95_ms": 3.79,
+  "latency_p99_ms": 4.75,
+  "latency_max_ms": 8.04,
+  "exact_match": 0.0,
+  "f1": 0.0988,
+  "rouge_l": 0.0755,
+  "index_build_time_s": 0.23,
+  "index_size_mb": 0.0,
+  "num_docs": 3633,
+  "num_queries": 323
+}

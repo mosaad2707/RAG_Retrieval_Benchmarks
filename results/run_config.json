@@ -1,0 +1,49 @@
+{
+  "timestamp": "20260420_215011",
+  "args": {
+    "datasets": [
+      "nfcorpus",
+      "fiqa",
+      "scifact",
+      "arguana",
+      "scidocs",
+      "trec-covid",
+      "nq",
+      "hotpotqa",
+      "fever",
+      "quora"
+    ],
+    "retrievers": [
+      "tfidf",
+      "bm25",
+      "bm25plus",
+      "bm25l"
+    ],
+    "top_k": [
+      1,
+      3,
+      5,
+      10,
+      20,
+      100
+    ],
+    "quick": false,
+    "skip_retrieval": false,
+    "skip_rag": true,
+    "skip_analysis": false,
+    "generator_backend": "ollama",
+    "generator_model": "gemma3:1b",
+    "rag_top_k": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "run_ragas": false,
+    "max_docs": null,
+    "max_queries": null,
+    "results_dir": "results",
+    "log_dir": "logs",
+    "config": "configs/base_config.yaml"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "scifact",
+  "retriever": "e5_large",
+  "top_k": 3,
+  "ndcg@3": 0.6769,
+  "mrr@3": 0.6656,
+  "map@3": 0.6519,
+  "recall@3": 0.7218,
+  "precision@3": 0.2656,
+  "latency_mean_ms": 9.26,
+  "latency_median_ms": 9.46,
+  "latency_p95_ms": 10.38,
+  "latency_p99_ms": 10.38,
+  "latency_max_ms": 10.38,
+  "exact_match": 0.0,
+  "f1": 0.1058,
+  "rouge_l": 0.0718,
+  "index_build_time_s": 663.46,
+  "index_size_mb": 21.23,
+  "num_docs": 5183,
+  "num_queries": 300
+}
